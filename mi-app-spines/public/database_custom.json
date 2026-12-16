@@ -56,31 +56,73 @@
     "created_utc": 1792083627
   },
   {
-    "id": "1x6fsac",
-    "title": "STAR WARS: Il Potere della Forza I & II",
+    "id": "1x6fsac_1",
+    "title": "STAR WARS: Il Potere della Forza I & II (Parte 1)",
     "raw_title": "STAR WARS: Il Potere della Forza I & II (PS3) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS3"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fsac.webp",
-    "hash": "f4125f1a7443d72ba2fa070146e7b58c",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fsac.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fsac_1.webp",
+    "hash": "fd607a126a92071f342f74bd04caffb9",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fsac_1.webp",
     "created_utc": 1792051443
   },
   {
-    "id": "1x6fr04",
-    "title": "Resistance Trilogy",
+    "id": "1x6fsac_2",
+    "title": "STAR WARS: Il Potere della Forza I & II (Parte 2)",
+    "raw_title": "STAR WARS: Il Potere della Forza I & II (PS3) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS3"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fsac_2.webp",
+    "hash": "0490f239982b18c1ef7ad75cac360db5",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fsac_2.webp",
+    "created_utc": 1792051443
+  },
+  {
+    "id": "1x6fr04_1",
+    "title": "Resistance Trilogy (Parte 1)",
     "raw_title": "Resistance Trilogy (PS3) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS3"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04.webp",
-    "hash": "fa17e433491302a9be67dd1125cb9868",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04_1.webp",
+    "hash": "9a642ae3de1dcc5ae05dac6c12bdfe67",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04_1.webp",
+    "created_utc": 1792051297
+  },
+  {
+    "id": "1x6fr04_2",
+    "title": "Resistance Trilogy (Parte 2)",
+    "raw_title": "Resistance Trilogy (PS3) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS3"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04_2.webp",
+    "hash": "282370f0bedec16dabd85a116a095589",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04_2.webp",
+    "created_utc": 1792051297
+  },
+  {
+    "id": "1x6fr04_3",
+    "title": "Resistance Trilogy (Parte 3)",
+    "raw_title": "Resistance Trilogy (PS3) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS3"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04_3.webp",
+    "hash": "e653d8e5953ffed9341501c2ecba522e",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1x6fr04_3.webp",
     "created_utc": 1792051297
   },
   {
@@ -1288,17 +1330,31 @@
     "created_utc": 1726616318
   },
   {
-    "id": "1fjejpo",
-    "title": "Prince of Persia 2008 & Trilogy",
+    "id": "1fjejpo_1",
+    "title": "Prince of Persia 2008 & Trilogy (Parte 1)",
     "raw_title": "Prince of Persia 2008 & Trilogy (PS3) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS3"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjejpo.webp",
-    "hash": "c5f77b68a1790c7ce5de9c42846bc035",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjejpo.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjejpo_1.webp",
+    "hash": "5231b3517ca9b285e44df3fab52dd086",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjejpo_1.webp",
+    "created_utc": 1726616203
+  },
+  {
+    "id": "1fjejpo_2",
+    "title": "Prince of Persia 2008 & Trilogy (Parte 2)",
+    "raw_title": "Prince of Persia 2008 & Trilogy (PS3) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS3"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjejpo_2.webp",
+    "hash": "37ea61668fd49887022049d85d5c2757",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjejpo_2.webp",
     "created_utc": 1726616203
   },
   {
@@ -1330,17 +1386,31 @@
     "created_utc": 1726615777
   },
   {
-    "id": "1fjecby",
-    "title": "Infamous & Infamous II",
+    "id": "1fjecby_1",
+    "title": "Infamous & Infamous II (Parte 1)",
     "raw_title": "Infamous & Infamous II (PS3) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS3"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjecby.webp",
-    "hash": "de76d4913eded61918373126053dc246",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjecby.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjecby_1.webp",
+    "hash": "b10fa5b914c2c6a495f7b9c601a08109",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjecby_1.webp",
+    "created_utc": 1726615678
+  },
+  {
+    "id": "1fjecby_2",
+    "title": "Infamous & Infamous II (Parte 2)",
+    "raw_title": "Infamous & Infamous II (PS3) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS3"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjecby_2.webp",
+    "hash": "3fd2a0c00a897b0e18d63b29a79a6559",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1fjecby_2.webp",
     "created_utc": 1726615678
   },
   {
@@ -1428,17 +1498,31 @@
     "created_utc": 1725117036
   },
   {
-    "id": "1f5pglt",
-    "title": "Infamous: Second Son & First Light",
+    "id": "1f5pglt_1",
+    "title": "Infamous: Second Son & First Light (Parte 1)",
     "raw_title": "Infamous: Second Son & First Light (PS4) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS4"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pglt.webp",
-    "hash": "556ebaadbd8ab986303fd76306a718e1",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pglt.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pglt_1.webp",
+    "hash": "0b088a0070fc863309305d2c0a3eedea",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pglt_1.webp",
+    "created_utc": 1725116945
+  },
+  {
+    "id": "1f5pglt_2",
+    "title": "Infamous: Second Son & First Light (Parte 2)",
+    "raw_title": "Infamous: Second Son & First Light (PS4) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS4"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pglt_2.webp",
+    "hash": "86e199308b39e2876a3731a966034f2a",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pglt_2.webp",
     "created_utc": 1725116945
   },
   {
@@ -1470,17 +1554,31 @@
     "created_utc": 1725116742
   },
   {
-    "id": "1f5pcq9",
-    "title": "God of War III Remastered & 2018",
+    "id": "1f5pcq9_1",
+    "title": "God of War III Remastered & 2018 (Parte 1)",
     "raw_title": "God of War III Remastered & 2018 (PS4) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS4"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pcq9.webp",
-    "hash": "3465e4187c8f5d43096a2caf6a4e4c97",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pcq9.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pcq9_1.webp",
+    "hash": "b55aaf663144a4fcd206495329a76063",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pcq9_1.webp",
+    "created_utc": 1725116659
+  },
+  {
+    "id": "1f5pcq9_2",
+    "title": "God of War III Remastered & 2018 (Parte 2)",
+    "raw_title": "God of War III Remastered & 2018 (PS4) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS4"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pcq9_2.webp",
+    "hash": "07e59488f05581e6955408ae80e90a93",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f5pcq9_2.webp",
     "created_utc": 1725116659
   },
   {
@@ -1554,17 +1652,31 @@
     "created_utc": 1725044423
   },
   {
-    "id": "1f535g6",
-    "title": "Gravity Rush I & 2",
+    "id": "1f535g6_1",
+    "title": "Gravity Rush I & 2 (Parte 1)",
     "raw_title": "Gravity Rush I & 2 (PS4) By RoninTony",
     "author": "u/-MonsterOck-",
     "consoles": [
       "PS4"
     ],
     "format": "ps",
-    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f535g6.webp",
-    "hash": "376b9af6746bef85396911368a1ad5df",
-    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f535g6.webp",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f535g6_1.webp",
+    "hash": "60bd5cc9829e6b9ebcde2c9b086630f7",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f535g6_1.webp",
+    "created_utc": 1725044347
+  },
+  {
+    "id": "1f535g6_2",
+    "title": "Gravity Rush I & 2 (Parte 2)",
+    "raw_title": "Gravity Rush I & 2 (PS4) By RoninTony",
+    "author": "u/-MonsterOck-",
+    "consoles": [
+      "PS4"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f535g6_2.webp",
+    "hash": "1089bd747385131c5d6a87d8724239b9",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1f535g6_2.webp",
     "created_utc": 1725044347
   },
   {
@@ -3565,5 +3677,635 @@
     "hash": "262b4b138b01c62e8bc85ce2abe8dad6",
     "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjvnn0.webp",
     "created_utc": 1797170592
+  },
+  {
+    "id": "1ym8kt9",
+    "title": "Pic Pic",
+    "raw_title": "Pic Pic (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ym8kt9.webp",
+    "hash": "4ed6760c724c2b90dec2ff86984ceaea",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ym8kt9.webp",
+    "created_utc": 1797424551
+  },
+  {
+    "id": "1ylgvq9",
+    "title": "Pic Pic",
+    "raw_title": "Pic Pic (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgvq9.webp",
+    "hash": "1944c8f2eacd8192a5463976b0e23529",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgvq9.webp",
+    "created_utc": 1797342966
+  },
+  {
+    "id": "1ylgv8f",
+    "title": "WarioWare Touched !",
+    "raw_title": "WarioWare Touched ! (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgv8f.webp",
+    "hash": "e326a4a5ed2a79f80f06dd6adcaafaa0",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgv8f.webp",
+    "created_utc": 1797342926
+  },
+  {
+    "id": "1ylguxh",
+    "title": "WarioWare Touched !",
+    "raw_title": "WarioWare Touched ! (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylguxh.webp",
+    "hash": "be7c73f4c3b8f672acb13140b44abd58",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylguxh.webp",
+    "created_utc": 1797342902
+  },
+  {
+    "id": "1ylgs43",
+    "title": "Professor Layton and the Spectre's Call",
+    "raw_title": "Professor Layton and the Spectre's Call (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgs43.webp",
+    "hash": "0f9727bfbc2802fdec90c1a4f7f501df",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgs43.webp",
+    "created_utc": 1797342686
+  },
+  {
+    "id": "1ylgrh0",
+    "title": "Professor Layton and the Last Specter",
+    "raw_title": "Professor Layton and the Last Specter (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgrh0.webp",
+    "hash": "31e45c8980e759547d256791d5676031",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgrh0.webp",
+    "created_utc": 1797342633
+  },
+  {
+    "id": "1ylgqvj",
+    "title": "Professor Layton and the Lost Future",
+    "raw_title": "Professor Layton and the Lost Future (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgqvj.webp",
+    "hash": "9d1ba24f875e346140756888a7fc2285",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgqvj.webp",
+    "created_utc": 1797342587
+  },
+  {
+    "id": "1ylgq0g",
+    "title": "Professor Layton and the Unwound Future",
+    "raw_title": "Professor Layton and the Unwound Future (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgq0g.webp",
+    "hash": "4c078351a101fce47393d04eeeb28e91",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgq0g.webp",
+    "created_utc": 1797342515
+  },
+  {
+    "id": "1ylgot1",
+    "title": "Professor Layton and Pandora's Box",
+    "raw_title": "Professor Layton and Pandora's Box (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgot1.webp",
+    "hash": "5ed41726386c9b0f575a4e9e207368d0",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgot1.webp",
+    "created_utc": 1797342420
+  },
+  {
+    "id": "1ylgmig",
+    "title": "Professor Layton and the Diabolical Box",
+    "raw_title": "Professor Layton and the Diabolical Box (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgmig.webp",
+    "hash": "56e61953c850de26072cf091827ba614",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgmig.webp",
+    "created_utc": 1797342236
+  },
+  {
+    "id": "1ylgm3q",
+    "title": "Professor Layton and the Curious Village",
+    "raw_title": "Professor Layton and the Curious Village (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgm3q.webp",
+    "hash": "17ef1f0b62b1f148052440baf462c729",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgm3q.webp",
+    "created_utc": 1797342203
+  },
+  {
+    "id": "1ylgls4",
+    "title": "Professor Layton and the Curious Village",
+    "raw_title": "Professor Layton and the Curious Village (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgls4.webp",
+    "hash": "58b617e1554620b566a762e7a3ced6ab",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgls4.webp",
+    "created_utc": 1797342179
+  },
+  {
+    "id": "1ylgla6",
+    "title": "PictoImage",
+    "raw_title": "PictoImage (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgla6.webp",
+    "hash": "14860765f7d5bc2f4acbb1e90e69eb14",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgla6.webp",
+    "created_utc": 1797342135
+  },
+  {
+    "id": "1ylgl1t",
+    "title": "PictoImage",
+    "raw_title": "PictoImage (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgl1t.webp",
+    "hash": "ca5e6842403d5cb9ad7672e4d9ce335f",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylgl1t.webp",
+    "created_utc": 1797342118
+  },
+  {
+    "id": "1ylawll",
+    "title": "Picross 3D",
+    "raw_title": "Picross 3D (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylawll.webp",
+    "hash": "143761ce2828c476370d78f71e8b27a4",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylawll.webp",
+    "created_utc": 1797321308
+  },
+  {
+    "id": "1ylawdh",
+    "title": "Picross 3D",
+    "raw_title": "Picross 3D (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylawdh.webp",
+    "hash": "2c3e4f7559e0e455f322139a9031a273",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylawdh.webp",
+    "created_utc": 1797321282
+  },
+  {
+    "id": "1ylavs0",
+    "title": "Picross",
+    "raw_title": "Picross DS (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylavs0.webp",
+    "hash": "5c1ac1efa3c4314c35f5c67fe7b06212",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylavs0.webp",
+    "created_utc": 1797321216
+  },
+  {
+    "id": "1ylavhx",
+    "title": "Picross",
+    "raw_title": "Picross DS (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylavhx.webp",
+    "hash": "d5294823623b2119c9735e9b07778b8e",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylavhx.webp",
+    "created_utc": 1797321183
+  },
+  {
+    "id": "1ylav7g",
+    "title": "The Legend Of Zelda: Phantom Hourglass & The Legend Of Zelda: Spirit Track",
+    "raw_title": "The Legend Of Zelda: Phantom Hourglass & The Legend Of Zelda: Spirit Track (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylav7g.webp",
+    "hash": "47c0a601ea5caa451731ccb81cce76a1",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylav7g.webp",
+    "created_utc": 1797321148
+  },
+  {
+    "id": "1ylauts",
+    "title": "The Legend Of Zelda: Phantom Hourglass & The Legend Of Zelda: Spirit Track",
+    "raw_title": "The Legend Of Zelda: Phantom Hourglass & The Legend Of Zelda: Spirit Track (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylauts.webp",
+    "hash": "b8f3406557cef76aeae0d9bba2284918",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylauts.webp",
+    "created_utc": 1797321105
+  },
+  {
+    "id": "1ylauly",
+    "title": "The Legend Of Zelda: Spirit Track",
+    "raw_title": "The Legend Of Zelda: Spirit Track (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylauly.webp",
+    "hash": "958d7d77f77e58427beac4a85fc750e9",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylauly.webp",
+    "created_utc": 1797321079
+  },
+  {
+    "id": "1ylau7a",
+    "title": "The Legend Of Zelda: Spirit Track",
+    "raw_title": "The Legend Of Zelda: Spirit Track (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylau7a.webp",
+    "hash": "75c136fcab097a0a8727ef7758d87400",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylau7a.webp",
+    "created_utc": 1797321031
+  },
+  {
+    "id": "1ylatte",
+    "title": "The Legend Of Zelda: Phantom Hourglass",
+    "raw_title": "The Legend Of Zelda: Phantom Hourglass (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylatte.webp",
+    "hash": "dc336fea22adc21f02b122e269ee16b4",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylatte.webp",
+    "created_utc": 1797320988
+  },
+  {
+    "id": "1ylativ",
+    "title": "The Legend Of Zelda: Phantom Hourglass",
+    "raw_title": "The Legend Of Zelda: Phantom Hourglass (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylativ.webp",
+    "hash": "506b560133aeaa32ed683e1f77727415",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylativ.webp",
+    "created_utc": 1797320954
+  },
+  {
+    "id": "1ylarxs",
+    "title": "Donkey Kong Jungle Climber",
+    "raw_title": "Donkey Kong Jungle Climber (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylarxs.webp",
+    "hash": "c0b375c8e9071179e09e3b1a021bf8a2",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylarxs.webp",
+    "created_utc": 1797320770
+  },
+  {
+    "id": "1ylarfx",
+    "title": "Donkey Kong Jungle Climber",
+    "raw_title": "Donkey Kong Jungle Climber (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylarfx.webp",
+    "hash": "4246ef79098e90f8ea60d3222f79d570",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ylarfx.webp",
+    "created_utc": 1797320716
+  },
+  {
+    "id": "1yk73o9",
+    "title": "Super Mario 3D World",
+    "raw_title": "Super Mario 3D World (Wii U) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yk73o9.webp",
+    "hash": "5acf2dad870865c6a785d6b7dd94f74e",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yk73o9.webp",
+    "created_utc": 1797201086
+  },
+  {
+    "id": "1yk735d",
+    "title": "Animal Crossing: Amiibo Festival",
+    "raw_title": "Animal Crossing: Amiibo Festival (Wii U) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yk735d.webp",
+    "hash": "bff0a297eac66568844a641bf9f1dfb2",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yk735d.webp",
+    "created_utc": 1797201048
+  },
+  {
+    "id": "1yjzrri",
+    "title": "Super Mario 3D World",
+    "raw_title": "Super Mario 3D World (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzrri.webp",
+    "hash": "5700506c5cfb3ce1bd0aa0cfc82f00bb",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzrri.webp",
+    "created_utc": 1797181661
+  },
+  {
+    "id": "1yjzqvs",
+    "title": "Professor Layton and the Miracle Mask & Professor Layton and the Azran Legacy",
+    "raw_title": "Professor Layton and the Miracle Mask & Professor Layton and the Azran Legacy (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzqvs.webp",
+    "hash": "28d2a8550f90467a04d7966f5c57851c",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzqvs.webp",
+    "created_utc": 1797181598
+  },
+  {
+    "id": "1yjzoc1",
+    "title": "Professor Layton and the Azran Legacy",
+    "raw_title": "Professor Layton and the Azran Legacy (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzoc1.webp",
+    "hash": "55b27bc56ea56b139c22ffa0db32cf87",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzoc1.webp",
+    "created_utc": 1797181417
+  },
+  {
+    "id": "1yjzng6",
+    "title": "Professor Layton and the Miracle Mask",
+    "raw_title": "Professor Layton and the Miracle Mask (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzng6.webp",
+    "hash": "a49e15eff4b6fa676c5702f359c12caa",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzng6.webp",
+    "created_utc": 1797181352
+  },
+  {
+    "id": "1yjzly6",
+    "title": "The Legend Of Zelda: A Link Between World",
+    "raw_title": "The Legend Of Zelda: A Link Between World (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzly6.webp",
+    "hash": "f95efc4075ed3b9ca11410178fac65e4",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzly6.webp",
+    "created_utc": 1797181259
+  },
+  {
+    "id": "1yjzkqf",
+    "title": "Rabbids 3D",
+    "raw_title": "Rabbids 3D (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzkqf.webp",
+    "hash": "714546b98da1c8af055e41d90b2eb26d",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzkqf.webp",
+    "created_utc": 1797181187
+  },
+  {
+    "id": "1yjzkba",
+    "title": "The Sims 3",
+    "raw_title": "The Sims 3 (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzkba.webp",
+    "hash": "54e97dec992ecef9345384561aaf7d95",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzkba.webp",
+    "created_utc": 1797181154
+  },
+  {
+    "id": "1yjzjnk",
+    "title": "MarioKart 7",
+    "raw_title": "MarioKart 7 (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzjnk.webp",
+    "hash": "c822ca6fa80ba5f05e41c828bf3abb30",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzjnk.webp",
+    "created_utc": 1797181106
+  },
+  {
+    "id": "1yjzisc",
+    "title": "Pokemon X & Y",
+    "raw_title": "Pokemon X & Y (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzisc.webp",
+    "hash": "3d017e69e54fefd802672a69f903017f",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzisc.webp",
+    "created_utc": 1797181041
+  },
+  {
+    "id": "1yjzgq5",
+    "title": "Pokemon Y",
+    "raw_title": "Pokemon Y (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzgq5.webp",
+    "hash": "52ad1532bdf4aaf154c2a3c136cc56b0",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzgq5.webp",
+    "created_utc": 1797180886
+  },
+  {
+    "id": "1yjzgbw",
+    "title": "Pokemon X",
+    "raw_title": "Pokemon X (3DS) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzgbw.webp",
+    "hash": "74b945c4a42dfdc202ba5d0feffa7d07",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjzgbw.webp",
+    "created_utc": 1797180859
+  },
+  {
+    "id": "1yjwo66",
+    "title": "Cahier De Vacances Pour Adultes 2",
+    "raw_title": "Cahier De Vacances Pour Adultes 2 (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwo66.webp",
+    "hash": "ec52d55e1aa75f632a4b0e228752d78d",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwo66.webp",
+    "created_utc": 1797173488
+  },
+  {
+    "id": "1yjwnje",
+    "title": "Super Mario 64",
+    "raw_title": "Super Mario 64 DS (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwnje.webp",
+    "hash": "be6404491ca4ed5057aa9645b062dcc2",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwnje.webp",
+    "created_utc": 1797173439
+  },
+  {
+    "id": "1yjwn0q",
+    "title": "Super Mario 64",
+    "raw_title": "Super Mario 64 DS (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwn0q.webp",
+    "hash": "0a15948a7c9774a84a6eb70e33f52f79",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwn0q.webp",
+    "created_utc": 1797173400
+  },
+  {
+    "id": "1yjwmgy",
+    "title": "De5 Ch1ffr3s et de5 L3ttres: L'Entrainement Cérébral Maximum!",
+    "raw_title": "De5 Ch1ffr3s et de5 L3ttres: L'Entrainement Cérébral Maximum! (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwmgy.webp",
+    "hash": "b4a9c2acbaeab552a47877b87794aa36",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwmgy.webp",
+    "created_utc": 1797173356
+  },
+  {
+    "id": "1yjwlfo",
+    "title": "Pokemon Platinum Version",
+    "raw_title": "Pokemon Platinum Version (DS / EU Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwlfo.webp",
+    "hash": "b109b0ddcece43e9ba1e3a787cf9b949",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwlfo.webp",
+    "created_utc": 1797173278
+  },
+  {
+    "id": "1yjwl02",
+    "title": "Pokemon Platinum Version",
+    "raw_title": "Pokemon Platinum Version (DS / USA Version) By u/ChonchonZen",
+    "author": "u/ChonchonZen",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwl02.webp",
+    "hash": "c25e9599288efcd76e0a73fef7c262e8",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwl02.webp",
+    "created_utc": 1797173243
   }
 ]

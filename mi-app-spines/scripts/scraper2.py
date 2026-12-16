@@ -6,6 +6,9 @@ scraper_custom.py — Igual que scraper.py, pero para r/CustomGameSpines
 - Base de datos: public/database_custom.json   (+ public/scrape_info_custom.json)
 - Detecta la consola por el título:  "(PS5)", "[3DS]", "PS4 & PS5"...
 - Las galerías (varios lomos en un post) se guardan como {id}_1, {id}_2...
+- Si UNA imagen trae varios lomos pegados (God of War, inFAMOUS, Resistance...) se cortan
+  automáticamente (ver spine_splitter.py): {id}_1, {id}_2... y, dentro de una galería,
+  {id}_{imagen}_{n}. Los títulos llevan "(Parte N)".
 
 Requiere en el .env (además de las variables B2 que ya usas):
     SCRAPECREATORS_API_KEY=...
@@ -25,6 +28,8 @@ import requests as normal_requests
 from curl_cffi import requests as curl_requests
 from PIL import Image
 from dotenv import load_dotenv
+
+from spine_splitter import split_spines   # debe estar en la misma carpeta (scripts/)
 
 load_dotenv(override=True)
 
@@ -222,8 +227,8 @@ def process_post(p, existing_ids, existing_hashes, existing_data):
     added = []
 
     for idx, img_url in enumerate(urls, 1):
-        u_id = post_id if len(urls) == 1 else f"{post_id}_{idx}"
-        if u_id in existing_ids:
+        base_id = post_id if len(urls) == 1 else f"{post_id}_{idx}"
+        if base_id in existing_ids:
             continue
         try:
             img_res = img_session.get(img_url, timeout=15)
@@ -236,57 +241,75 @@ def process_post(p, existing_ids, existing_hashes, existing_data):
             if img.width > img.height:
                 img = img.rotate(90, expand=True)
 
-            ratio = img.height / img.width
-            if ratio < MIN_SPINE_RATIO:
-                print(f"⚠️ Omitido: no tiene formato de spine ({img.width}x{img.height}): {title[:60]}")
-                continue
-
-            if img.height > 12000:
-                aspect = img.width / img.height
-                img = img.resize((int(8000 * aspect), 8000), Image.Resampling.LANCZOS)
-
-            h = get_image_hash(img)
-            if h in existing_hashes:
-                print("⚠️ Imagen duplicada (mismo hash).")
-                continue
-
-            buffer = BytesIO()
-            img.convert("RGBA").save(buffer, format="WEBP", quality=85)
-            buffer.seek(0)
-
-            # Backup local
-            os.makedirs(LOCAL_BACKUP_DIR, exist_ok=True)
-            with open(os.path.join(LOCAL_BACKUP_DIR, f"{u_id}.webp"), 'wb') as f:
-                f.write(buffer.getvalue())
-
-            # Backblaze B2 -> carpeta custom/
-            filename_b2 = f"{B2_FOLDER}/{u_id}.webp"
-            s3_client.upload_fileobj(buffer, B2_BUCKET_NAME, filename_b2, ExtraArgs={'ContentType': 'image/webp'})
-            prefix = B2_PUBLIC_URL_PREFIX or f"https://cdn.thespinearchive.xyz/file/{B2_BUCKET_NAME}"
-            public_image_url = f"{prefix.rstrip('/')}/{filename_b2}"
-
-            entry = {
-                "id": u_id,
-                "title": clean_title(title),
-                "raw_title": title,
-                "author": author_name,
-                "consoles": consoles or ["Other"],
-                "format": CONSOLE_TO_FORMAT.get(consoles[0], "") if consoles else "",
-                "src": public_image_url,
-                "hash": h,
-                "image": public_image_url,
-                "created_utc": int(p.get('created_utc', time.time()))
-            }
-            existing_data.append(entry)
-            existing_ids.add(u_id)
-            existing_hashes.add(h)
-            added.append(entry)
-            save_db(existing_data)
-            tag = f" [{idx}/{len(urls)}]" if len(urls) > 1 else ""
-            print(f"🎉 '{entry['title']}' ({'/'.join(entry['consoles'])}){tag} añadido.")
-            time.sleep(1)
+            # Varios lomos pegados en una sola imagen -> se cortan (si no hay nada que cortar, 1 trozo)
+            pieces = split_spines(img)
+            if len(pieces) > 1:
+                print(f"✂️  {len(pieces)} lomos en una sola imagen, se cortan: {title[:60]}")
         except Exception as e:
-            print(f"❌ Error procesando {u_id}: {e}")
+            print(f"❌ Error descargando {base_id}: {e}")
+            continue
+
+        for part, piece in enumerate(pieces, 1):
+            u_id = base_id if len(pieces) == 1 else f"{base_id}_{part}"
+            if u_id in existing_ids:
+                continue
+            try:
+                ratio = piece.height / piece.width
+                if ratio < MIN_SPINE_RATIO:
+                    print(f"⚠️ Omitido: no tiene formato de spine ({piece.width}x{piece.height}): {title[:60]}")
+                    continue
+
+                if piece.height > 12000:
+                    aspect = piece.width / piece.height
+                    piece = piece.resize((int(8000 * aspect), 8000), Image.Resampling.LANCZOS)
+
+                h = get_image_hash(piece)
+                if h in existing_hashes:
+                    print("⚠️ Imagen duplicada (mismo hash).")
+                    continue
+
+                buffer = BytesIO()
+                piece.convert("RGBA").save(buffer, format="WEBP", quality=85)
+                buffer.seek(0)
+
+                # Backup local
+                os.makedirs(LOCAL_BACKUP_DIR, exist_ok=True)
+                with open(os.path.join(LOCAL_BACKUP_DIR, f"{u_id}.webp"), 'wb') as f:
+                    f.write(buffer.getvalue())
+
+                # Backblaze B2 -> carpeta custom/
+                filename_b2 = f"{B2_FOLDER}/{u_id}.webp"
+                s3_client.upload_fileobj(buffer, B2_BUCKET_NAME, filename_b2, ExtraArgs={'ContentType': 'image/webp'})
+                prefix = B2_PUBLIC_URL_PREFIX or f"https://cdn.thespinearchive.xyz/file/{B2_BUCKET_NAME}"
+                public_image_url = f"{prefix.rstrip('/')}/{filename_b2}"
+
+                entry_title = clean_title(title)
+                if len(pieces) > 1:
+                    entry_title = f"{entry_title} (Parte {part})"
+
+                entry = {
+                    "id": u_id,
+                    "title": entry_title,
+                    "raw_title": title,
+                    "author": author_name,
+                    "consoles": consoles or ["Other"],
+                    "format": CONSOLE_TO_FORMAT.get(consoles[0], "") if consoles else "",
+                    "src": public_image_url,
+                    "hash": h,
+                    "image": public_image_url,
+                    "created_utc": int(p.get('created_utc', time.time()))
+                }
+                existing_data.append(entry)
+                existing_ids.add(u_id)
+                existing_hashes.add(h)
+                added.append(entry)
+                save_db(existing_data)
+                tag = f" [{idx}/{len(urls)}]" if len(urls) > 1 else ""
+                tag += f" [lomo {part}/{len(pieces)}]" if len(pieces) > 1 else ""
+                print(f"🎉 '{entry['title']}' ({'/'.join(entry['consoles'])}){tag} añadido.")
+                time.sleep(1)
+            except Exception as e:
+                print(f"❌ Error procesando {u_id}: {e}")
     return added
 
 
@@ -299,6 +322,7 @@ def update_database():
     existing_data = load_db()
     existing_ids = {item['id'] for item in existing_data}
     existing_hashes = {item['hash'] for item in existing_data if 'hash' in item}
+    known_posts = {i.split('_')[0] for i in existing_ids}   # post archivado = alguno de sus ids ({id}, {id}_1, {id}_2_1...)
     print(f"\n🚀 Actualizando r/{SUBREDDIT} -> B2 {B2_BUCKET_NAME}/{B2_FOLDER}/")
     print(f"📊 database_custom.json actual: {len(existing_data)} entradas.")
 
@@ -320,10 +344,12 @@ def update_database():
             p = post.get('data', post)
             pid = str(p.get('id', ''))
             # Ya archivado (post simple o cualquier imagen de una galería)
-            if pid in existing_ids or f"{pid}_1" in existing_ids:
+            if pid in known_posts:
                 continue
             page_had_new = True
-            new_entries += process_post(p, existing_ids, existing_hashes, existing_data)
+            added = process_post(p, existing_ids, existing_hashes, existing_data)
+            new_entries += added
+            known_posts.add(pid)
         new_after = data.get("after")
         # Si una página entera ya estaba archivada, paramos (ya estamos al día)
         if not new_after or new_after == after or (not page_had_new and existing_data):
