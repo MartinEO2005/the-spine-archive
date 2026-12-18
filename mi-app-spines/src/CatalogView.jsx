@@ -9,6 +9,7 @@ import LegalView from './LegalView';
 import SeoTextSection from './components/catalog/SeoTextSection';
 import FilterMenu from './components/catalog/FilterMenu';
 import UpdateModal from './components/catalog/UpdateModal';
+import FooterLinks from './components/FooterLinks';
 
 const CatalogView = ({ onConfirm, initialSelected = [], isMobile = false, onOpenGuide, onOpenTagEdit, onGoHome }) => {
   const [spines, setSpines] = useState([]);
@@ -526,7 +527,8 @@ const CatalogView = ({ onConfirm, initialSelected = [], isMobile = false, onOpen
         zIndex: 500,
         display: 'flex',
         justifyContent: 'center',
-        gap: '15px'
+        gap: '6px 15px',
+        flexWrap: 'wrap'
       }}>
         <span>© {new Date().getFullYear()} The Spine Archive.</span>
         
@@ -544,9 +546,8 @@ const CatalogView = ({ onConfirm, initialSelected = [], isMobile = false, onOpen
 
         <span>|</span>
 
-        <span onClick={() => changeView('legal')} style={{ cursor: 'pointer', textDecoration: 'underline' }}>
-          Privacy Policy &amp; Terms of Service
-        </span>
+        {/* Enlaces reales a las páginas estáticas (About, Guides, Privacy, Terms, DMCA, Contact) */}
+        <FooterLinks />
       </div>
     </div> 
   );

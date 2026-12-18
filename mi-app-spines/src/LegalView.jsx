@@ -35,7 +35,7 @@ const LegalView = ({ onBack }) => {
         LEGAL & PRIVACY
       </h1>
       <p style={{ fontSize: '11px', color: '#666', marginBottom: '30px', borderBottom: '1px solid #333', paddingBottom: '20px' }}>
-        Last Updated: {new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}
+        Last Updated: December 2026
       </p>
 
       {/* --- PRIVACY POLICY --- */}

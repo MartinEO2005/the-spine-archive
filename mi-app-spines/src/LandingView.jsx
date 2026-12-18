@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import CookieBanner from './components/CookieBanner';
+import LandingInfo from './components/LandingInfo';
 
 // =====================================================================
 // LANDING / SELECTOR DE PLATAFORMA — estilo pantalla de selección arcade
@@ -70,12 +71,12 @@ const LandingView = ({ onSelect }) => {
   // Navegación con teclado: ← → para elegir, ENTER / ESPACIO para entrar
   useEffect(() => {
     const onKey = (e) => {
-      // No interferir con botones/campos (p. ej. el banner de cookies)
-      if (e.target.closest && e.target.closest('button, input, textarea, select')) return;
+      // No interferir con botones/campos (p. ej. el banner de cookies) ni con el bloque informativo
+      if (e.target.closest && e.target.closest('button, input, textarea, select, .tsa-info')) return;
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
         e.preventDefault();
         setActive(prev => (prev === 0 ? 1 : 0));
-      } else if (e.key === 'Enter' || e.key === ' ') {
+      } else if (e.key === 'Enter') { // (sin Espacio: ahora la página hace scroll)
         e.preventDefault();
         onSelect(SECTIONS[active].key);
       }
@@ -85,6 +86,7 @@ const LandingView = ({ onSelect }) => {
   }, [active, onSelect]);
 
   return (
+    <>
     <div className="tsa-landing">
       <style>
         {`
@@ -339,6 +341,8 @@ const LandingView = ({ onSelect }) => {
 
       <CookieBanner />
     </div>
+    <LandingInfo />
+    </>
   );
 };
 

@@ -1,6 +1,18 @@
 import React from 'react';
 import CookieConsent from 'react-cookie-consent';
 
+// Consent Mode: index.html deja todo en 'denied' por defecto; al aceptar se concede.
+const grantConsent = () => {
+  if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+    window.gtag('consent', 'update', {
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      analytics_storage: 'granted',
+    });
+  }
+};
+
 const CookieBanner = () => {
   return (
     <CookieConsent
@@ -38,9 +50,10 @@ const CookieBanner = () => {
         cursor: 'pointer'
       }}
       expires={150}
+      onAccept={grantConsent}
     >
-      We use cookies to analyze site traffic and display popular content via Google Analytics . 
-      By accepting, you agree to our privacy policy.
+      We use cookies to analyze site traffic (Google Analytics) and to show ads (Google AdSense).
+      By accepting, you agree to our <a href="/privacy/" style={{ color: '#ffcc00' }}>privacy policy</a>.
     </CookieConsent>
   );
 };

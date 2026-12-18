@@ -4,6 +4,7 @@ import SpineGrid from './SpineGrid';
 import CustomStatsView from './CustomStatsView';
 import AboutView from './AboutView';
 import LegalView from './LegalView';
+import FooterLinks from './components/FooterLinks';
 
 // =====================================================================
 // CATÁLOGO "OTRAS CONSOLAS" (r/CustomGameSpines)
@@ -472,12 +473,12 @@ const CustomCatalogView = ({ onConfirm, initialSelected = [], isMobile = false, 
         zIndex: 500,
         display: 'flex',
         justifyContent: 'center',
-        gap: '15px'
+        gap: '6px 15px',
+        flexWrap: 'wrap'
       }}>
         <span>© {new Date().getFullYear()} The Spine Archive.</span>
-        <span onClick={() => changeView('legal')} style={{ cursor: 'pointer', textDecoration: 'underline' }}>
-          Privacy Policy &amp; Terms of Service
-        </span>
+        {/* Enlaces reales a las páginas estáticas */}
+        <FooterLinks />
       </div>
     </div>
   );

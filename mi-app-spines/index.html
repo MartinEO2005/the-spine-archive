@@ -1,25 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- Google Consent Mode: todo denegado hasta que el visitante acepta el banner de cookies.
+         Si ya aceptó antes (cookie "true"), se concede de inmediato. Debe ir ANTES de gtag/AdSense. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+        analytics_storage: 'denied', wait_for_update: 500
+      });
+      try {
+        if (document.cookie.indexOf('thespinearchive_cookie_consent=true') > -1) {
+          gtag('consent', 'update', {
+            ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
+          });
+        }
+      } catch (e) {}
+      gtag('js', new Date());
+      gtag('config', 'G-1VE51SY1F3');
+    </script>
+
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9420513914554005"
      crossorigin="anonymous"></script>
 
     <!-- Google Analytics (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VE51SY1F3"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-1VE51SY1F3');
-    </script>
 
     <meta charset="UTF-8" />
     <link rel="icon" type="image/jpeg" href="/logo.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />   
      
-    <title>The Spine Archive | Custom Nintendo Switch Spines Tool</title>
-    <meta name="description" content="The ultimate tool to find, organize, and generate custom Nintendo Switch spines. Access thousands of free replacement designs for your physical game collection.">
+    <title>The Spine Archive | Custom Game Spines Archive &amp; Print Tool</title>
+    <meta name="description" content="A free, searchable archive of fan-made custom game spines for Nintendo Switch, PlayStation, Xbox and more, with a print tool that outputs true-size PDFs.">
     
     <meta name="keywords" content="Nintendo Switch Spines, Custom Switch Spines, Spine Generator Tool, Replacement Game Art, SwitchSpines">
     
@@ -90,6 +104,18 @@
 
   <h2>About the Creator</h2>
   <p>The Spine Archive was developed by Martin Otero Di Lorenzo to bridge the gap between talented community artists and everyday collectors. By utilizing modern web technologies, I created a streamlined utility that completely removes the need for complex image editing software, making physical game preservation and customization accessible to everyone.</p>
+
+  <h2>Explore</h2>
+  <ul>
+    <li><a href="/?section=switch">Nintendo Switch spines catalogue</a></li>
+    <li><a href="/?section=custom">PlayStation, Xbox and other console spines</a></li>
+    <li><a href="/guides/">Printing and sizing guides</a></li>
+    <li><a href="/about/">About The Spine Archive</a></li>
+    <li><a href="/privacy/">Privacy Policy</a></li>
+    <li><a href="/terms/">Terms of Use</a></li>
+    <li><a href="/content-removal/">Content removal and DMCA</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
 </div>
 
     <script type="module" src="/src/main.jsx"></script>

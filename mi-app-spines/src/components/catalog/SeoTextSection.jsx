@@ -50,7 +50,7 @@ const SeoTextSection = () => {
         3. Community Curation & Fair Use
       </h3>
       <p style={{ marginBottom: '15px' }}>
-        The Spine Archive operates as a non-profit archival library and utility suite. All hosted designs are user-submitted fan artwork. Game titles, trademarked logos, and character designs remain the exclusive intellectual property of their respective publishers, including Nintendo Co., Ltd. Materials hosted here are intended strictly for personal collection management under Fair Use provisions.
+        The Spine Archive is an independent, free-to-use archival library and utility suite supported by voluntary donations and advertising. All hosted designs are user-submitted fan artwork. Game titles, trademarked logos, and character designs remain the exclusive intellectual property of their respective publishers, including Nintendo Co., Ltd. Materials hosted here are intended strictly for personal collection management under Fair Use provisions.
       </p>
     </article>
   );

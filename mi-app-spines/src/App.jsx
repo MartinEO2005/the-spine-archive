@@ -9,6 +9,7 @@ import CookieBanner from './components/CookieBanner';
 import MobileInfoView from './components/MobileInfoView'; 
 import LandingView from './LandingView';
 import CustomCatalogView from './CustomCatalogView';
+import usePageMeta from './utils/pageMeta';
 
 // null = landing · 'switch' = catálogo actual · 'custom' = otras consolas
 const readSectionFromUrl = () => {
@@ -26,6 +27,9 @@ function App() {
   const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
   const [showMobileNoticeModal, setShowMobileNoticeModal] = useState(false);
   const [section, setSection] = useState(readSectionFromUrl);
+
+  // <title>, description, canonical y robots por vista (ver utils/pageMeta.js)
+  usePageMeta();
 
   // Leer la URL al iniciar la web (?view=guide o ?view=tag-edit)
   useEffect(() => {
