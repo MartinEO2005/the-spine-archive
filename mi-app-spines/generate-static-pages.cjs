@@ -22,7 +22,7 @@ const byPath = Object.fromEntries(pages.map((p) => [p.path, p]));
 const url = (p) => `${SITE}/${p}`;
 
 const NAV = [
-  ['/?section=switch', 'Switch Spines'],
+  ['/?section=switch', 'Switch'],
   ['/?section=custom', 'Other Consoles'],
   ['/guides/', 'Guides'],
   ['/about/', 'About'],
@@ -41,52 +41,72 @@ const FOOTER_LINKS = [
 const CSS = `
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#111;color:#e6e6e6;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+body{margin:0;background:#111;color:rgba(255,255,255,.85);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7}
 a{color:#ffcc00}
 a:hover{color:#fff}
-header.site{background:#000;border-bottom:3px solid #b30000}
-.bar{max-width:1000px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:bold;letter-spacing:1px;font-size:15px}
-.brand img{width:36px;height:36px;border-radius:4px;object-fit:cover}
-nav.main{display:flex;flex-wrap:wrap;gap:6px 20px}
-nav.main a{color:#ddd;text-decoration:none;font-size:15px;padding:4px 0;border-bottom:2px solid transparent}
-nav.main a:hover,nav.main a[aria-current="page"]{color:#ffcc00;border-bottom-color:#ffcc00}
-main{max-width:820px;margin:0 auto;padding:28px 20px 56px}
-.crumbs{font-size:14px;color:#aaa;margin-bottom:10px}
-.crumbs a{color:#ccc}
-h1{font-size:2rem;line-height:1.25;margin:0 0 14px;color:#fff}
-h2{font-size:1.4rem;line-height:1.3;margin:2.2rem 0 .6rem;color:#fff;border-left:5px solid #b30000;padding-left:12px}
-h3{font-size:1.1rem;margin:1.6rem 0 .4rem;color:#ffcc00}
+/* ---- barra superior: igual que la web (rojo #b30000, logo, nav en mayúsculas, botón Ko-fi) ---- */
+header.site{background:#b30000;position:sticky;top:0;z-index:100}
+.bar{min-height:70px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 0;padding:0 30px}
+.bar .logo{display:block;height:70px;margin-right:30px}
+.bar .logo img{height:70px;width:auto;display:block}
+nav.main{display:flex;flex-wrap:wrap;align-items:center}
+nav.main a{color:#fff;text-decoration:none;font-weight:bold;font-size:15px;letter-spacing:.3px;padding:8px 14px;border-bottom:2px solid transparent;text-transform:uppercase}
+nav.main a:hover{border-bottom-color:rgba(255,255,255,.6);color:#fff}
+nav.main a[aria-current="page"]{border-bottom-color:#fff}
+.bar .sp{flex:1}
+.bar .sk{font-family:"Press Start 2P",monospace;color:#ffcc00;font-size:11px;text-decoration:none;text-shadow:2px 2px 0 #000;letter-spacing:1px;margin-right:25px;white-space:nowrap}
+.bar .sk:hover{color:#fff}
+.bar .kofi{background:#000;color:#ffcc00;border:2px solid #ffcc00;border-radius:5px;padding:10px 15px;font-weight:bold;font-size:13px;text-decoration:none;white-space:nowrap}
+.bar .kofi:hover{background:#ffcc00;color:#000}
+/* ---- contenido ---- */
+main{max-width:850px;margin:0 auto;padding:40px 20px 70px}
+.back{display:inline-block;background:#1a1a1a;color:#fff;border:1px solid #444;border-radius:4px;padding:10px 16px;font-family:"Press Start 2P",monospace;font-size:10px;text-decoration:none;margin-bottom:34px}
+.back:hover{border-color:#ffcc00;color:#ffcc00}
+.crumbs{font-size:13px;color:#777;margin-bottom:12px}
+.crumbs a{color:#999}
+h1{font-family:"Press Start 2P",monospace;font-size:24px;line-height:1.5;font-weight:normal;color:#ffcc00;margin:0 0 12px;text-shadow:3px 3px 0 #000}
+.meta{font-size:12px;color:#777;margin:0 0 30px;padding-bottom:20px;border-bottom:1px solid #333}
+h2{font-size:20px;line-height:1.35;color:#fff;margin:2.4rem 0 1.1rem;padding-bottom:8px;border-bottom:2px solid #b30000}
+h3{font-size:15px;color:#ffcc00;margin:1.6rem 0 .5rem}
 p,ul,ol,dl,table{margin:0 0 1rem}
-ul,ol{padding-left:1.4rem}
-li{margin-bottom:.4rem}
-.lead{font-size:1.15rem;color:#fff}
-.meta{color:#aaa;font-size:14px}
-dt{font-weight:bold;color:#ffcc00;margin-top:.8rem}
-dd{margin:0 0 .4rem 0}
-table{border-collapse:collapse;width:100%;background:#181818}
-th,td{border:1px solid #333;padding:8px 12px;text-align:left}
-th{background:#222;color:#fff}
-.cta{background:#1b1b1b;border:1px solid #333;border-left:5px solid #ffcc00;border-radius:4px;padding:16px 18px;margin:2rem 0}
-.cta p{margin:0 0 .5rem}
-.cta a.btn{display:inline-block;margin:6px 10px 0 0;padding:9px 16px;background:#b30000;color:#fff;text-decoration:none;font-weight:bold;border-radius:4px;font-size:15px}
-.cta a.btn:hover{background:#d40000;color:#fff}
+ul,ol{padding-left:1.4rem;color:#ccc}
+li{margin-bottom:.45rem}
+strong{color:#fff}
+.lead{font-size:17px;color:#fff;margin-top:1.4rem}
+dt{font-weight:bold;color:#ffcc00;margin-top:1rem}
+dd{margin:0 0 .5rem 0;color:#ccc}
+table{border-collapse:collapse;width:100%;background:#1a1a1a}
+th,td{border:1px solid #333;padding:9px 12px;text-align:left}
+th{background:#b30000;color:#fff}
+.cta{background:#1a1a1a;border:3px solid #b30000;border-radius:6px;padding:22px 24px;margin:2.6rem 0}
+.cta p{margin:0 0 .8rem;color:#fff}
+.cta a.btn{display:inline-block;margin:6px 12px 0 0;padding:12px 16px;background:#b30000;color:#fff;text-decoration:none;font-family:"Press Start 2P",monospace;font-size:10px;line-height:1.5;border-radius:4px;border:2px solid #b30000}
+.cta a.btn:hover{background:#000;color:#ffcc00;border-color:#ffcc00}
+.cta a.btn.alt{background:#0a58c9;border-color:#0a58c9}
+.cta a.btn.alt:hover{background:#000;color:#ffcc00;border-color:#ffcc00}
 .cards{list-style:none;padding:0;margin:0 0 1rem}
-.cards li{background:#181818;border:1px solid #2c2c2c;border-radius:4px;padding:14px 16px;margin-bottom:12px}
-.cards a.t{font-weight:bold;font-size:1.1rem}
-.cards p{margin:.3rem 0 0;color:#cfcfcf;font-size:15px}
-.related h2{font-size:1.1rem}
-footer.site{background:#000;border-top:3px solid #b30000;color:#aaa;font-size:14px}
-footer.site .in{max-width:1000px;margin:0 auto;padding:22px 20px}
-footer.site nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:12px}
-footer.site a{color:#ccc}
+.cards li{background:#1a1a1a;border:2px solid #2c2c2c;border-left:5px solid #b30000;border-radius:4px;padding:16px 18px;margin-bottom:14px}
+.cards li:hover{border-color:#ffcc00;border-left-color:#ffcc00}
+.cards a.t{font-weight:bold;font-size:17px;text-decoration:none;color:#ffcc00}
+.cards a.t:hover{color:#fff}
+.cards p{margin:.4rem 0 0;color:#bbb;font-size:14px}
+.related{margin-top:2.4rem}
+.related h2{font-size:16px}
+.related ul{list-style:none;padding:0}
+.related li{margin-bottom:.5rem}
+.related li:before{content:"\\25B6\\00a0";color:#b30000;font-size:11px}
+footer.site{background:#000;border-top:2px solid #b30000;color:#888;font-size:12px}
+footer.site .in{max-width:1000px;margin:0 auto;padding:22px 20px 26px;text-align:center}
+footer.site nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin-bottom:12px}
+footer.site a{color:#ffcc00}
 footer.site p{margin:0 0 .5rem;line-height:1.5}
-#cc{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;border-top:2px solid #b30000;padding:12px 16px;font-size:13px;line-height:1.5;z-index:99999;display:none}
+#cc{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;border-top:2px solid #b30000;padding:12px 16px;font-size:12px;line-height:1.5;z-index:99999;display:none}
 #cc .row{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
-#cc button{border:0;border-radius:4px;padding:9px 18px;font-weight:bold;cursor:pointer;font-size:13px}
+#cc button{border:0;border-radius:4px;padding:8px 16px;font-family:"Press Start 2P",monospace;font-size:10px;font-weight:bold;cursor:pointer}
 #cc .ok{background:#ffcc00;color:#000}
 #cc .no{background:#333;color:#fff}
-@media(max-width:600px){body{font-size:16px}h1{font-size:1.6rem}}
+@media(max-width:820px){header.site{position:static}.bar{padding:6px 14px}.bar .logo,.bar .logo img{height:52px}.bar .logo{margin-right:12px}nav.main a{font-size:13px;padding:6px 9px}.bar .sk{display:none}.bar .sp{display:none}.bar .kofi{margin:6px 0 6px auto;font-size:12px;padding:8px 10px}}
+@media(max-width:600px){h1{font-size:17px}h2{font-size:18px}main{padding:28px 16px 56px}}
 `;
 
 // Consent Mode v2: todo denegado por defecto; se concede solo si el visitante ya aceptó.
@@ -186,7 +206,7 @@ function render(page) {
   const cta =
     page.type === 'guide' || page.path === 'about/'
       ? `<div class="cta"><p><strong>Ready to build your sheet?</strong> Browse the catalogue, pick your spines and download a print-ready PDF.</p>
-<a class="btn" href="/?section=switch">Nintendo Switch spines</a><a class="btn" href="/?section=custom">PlayStation, Xbox &amp; other consoles</a></div>`
+<a class="btn" href="/?section=switch">Nintendo Switch spines</a><a class="btn alt" href="/?section=custom">PlayStation, Xbox &amp; other consoles</a></div>`
       : '';
 
   const related =
@@ -197,6 +217,8 @@ function render(page) {
           .map((r) => `<li><a href="/${r.path}">${esc(r.h1)}</a></li>`)
           .join('')}</ul></aside>`
       : '';
+
+  const back = `<a class="back" href="/">&larr; BACK TO HOME</a>`;
 
   const nav = NAV.map(([href, label]) => {
     const current = href === `/${page.path}` ? ' aria-current="page"' : '';
@@ -228,14 +250,21 @@ ${CONSENT_HEAD}
 <meta name="twitter:description" content="${esc(page.description)}">
 <meta name="google-site-verification" content="evAbUqYISZpTJVK6BWzu4jgHAjx_E7KYqoWgQTvRfw4">
 <script type="application/ld+json">${jsonLd(page)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
 <style>${CSS}</style>
 </head>
 <body>
 <header class="site"><div class="bar">
-<a class="brand" href="/"><img src="/logo.jpg" alt="The Spine Archive logo" width="36" height="36"><span>THE SPINE ARCHIVE</span></a>
+<a class="logo" href="/"><img src="/logo-header.png" alt="The Spine Archive" width="162" height="140"></a>
 <nav class="main" aria-label="Main">${nav}</nav>
+<span class="sp"></span>
+<a class="sk" href="https://www.stopkillinggames.com/" target="_blank" rel="noopener noreferrer">&#9994; #StopKillingGames</a>
+<a class="kofi" href="https://ko-fi.com/martineo" target="_blank" rel="noopener noreferrer">&#11088; SUPPORT THE PROJECT</a>
 </div></header>
 <main>
+${back}
 ${crumbs}
 <article>
 <h1>${esc(page.h1)}</h1>
