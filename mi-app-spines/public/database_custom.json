@@ -4307,5 +4307,173 @@
     "hash": "c25e9599288efcd76e0a73fef7c262e8",
     "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yjwl02.webp",
     "created_utc": 1797173243
+  },
+  {
+    "id": "1ysimdm",
+    "title": "Paper Mario Sticker Star",
+    "raw_title": "Paper Mario Sticker Star (3DS / EU version) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ysimdm.webp",
+    "hash": "54dd370cdbd69208953d53efcf31d73e",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ysimdm.webp",
+    "created_utc": 1798107704
+  },
+  {
+    "id": "1ysilp7",
+    "title": "Mario Party 10",
+    "raw_title": "Mario Party 10 (Wii U) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ysilp7.webp",
+    "hash": "22625966c44867ff9464392fdaf04551",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ysilp7.webp",
+    "created_utc": 1798107629
+  },
+  {
+    "id": "1yqxy6r",
+    "title": "Paper Mario Color Splash",
+    "raw_title": "Paper Mario Color Splash (Wii U) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yqxy6r.webp",
+    "hash": "5c264bfc93474b50802a97604029f942",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yqxy6r.webp",
+    "created_utc": 1797938425
+  },
+  {
+    "id": "1yqxxlr",
+    "title": "Kirby and the Rainbow Paintbrush",
+    "raw_title": "Kirby and the Rainbow Paintbrush (Wii U / EU Version) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yqxxlr.webp",
+    "hash": "de9f425fdd4261a4443230b12397a4f6",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yqxxlr.webp",
+    "created_utc": 1797938368
+  },
+  {
+    "id": "1ypsxtp",
+    "title": "Mario maker",
+    "raw_title": "Mario maker 3ds by Meta0link",
+    "author": "u/meta0linklyt",
+    "consoles": [
+      "3DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ypsxtp.webp",
+    "hash": "40e6c4a7415f2d757863d78edb958cfa",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ypsxtp.webp",
+    "created_utc": 1797811756
+  },
+  {
+    "id": "1ypskul",
+    "title": "Mario kart",
+    "raw_title": "Mario kart ds DS by Meta0link",
+    "author": "u/meta0linklyt",
+    "consoles": [
+      "DS"
+    ],
+    "format": "ds",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ypskul.webp",
+    "hash": "ae6941eb4876b62ff052631d26fc8356",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1ypskul.webp",
+    "created_utc": 1797810915
+  },
+  {
+    "id": "1yph6q5",
+    "title": "Splatoon",
+    "raw_title": "Splatoon (WII U) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph6q5.webp",
+    "hash": "62aebe2b12be22e16db7c462ee287966",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph6q5.webp",
+    "created_utc": 1797780182
+  },
+  {
+    "id": "1yph5xy",
+    "title": "Super Paper Mario",
+    "raw_title": "Super Paper Mario (WII / EU Version)  by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii"
+    ],
+    "format": "dvd",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph5xy.webp",
+    "hash": "58ba82a64702f69332e003a2ff8af6c5",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph5xy.webp",
+    "created_utc": 1797780120
+  },
+  {
+    "id": "1yph522",
+    "title": "Lego City Undercover",
+    "raw_title": "Lego City Undercover (WII U) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph522.webp",
+    "hash": "4593a792c515520f2a274e9bc4da0e7e",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph522.webp",
+    "created_utc": 1797780053
+  },
+  {
+    "id": "1yph473",
+    "title": "Yoshi's Woolly World",
+    "raw_title": "Yoshi's Woolly World (WII U) by u/DeltaDoki",
+    "author": "u/DeltaDoki",
+    "consoles": [
+      "Wii U"
+    ],
+    "format": "wiiu",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph473.webp",
+    "hash": "5a1f42ddad6b077f399c0639e31d4f8b",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yph473.webp",
+    "created_utc": 1797779991
+  },
+  {
+    "id": "1yoo0kt",
+    "title": "LittleBigPlanet 3",
+    "raw_title": "LittleBigPlanet 3 (PS4) by u/CookieOnYouTube_",
+    "author": "u/CookieOnYouTube_",
+    "consoles": [
+      "PS4"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yoo0kt.webp",
+    "hash": "548d7d2e3707bf924dbb320304389851",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yoo0kt.webp",
+    "created_utc": 1797687784
+  },
+  {
+    "id": "1yonztl",
+    "title": "Castlevania Belmont's Curse",
+    "raw_title": "Castlevania Belmont's Curse (PS5) by u/CookieOnYouTube_",
+    "author": "u/CookieOnYouTube_",
+    "consoles": [
+      "PS5"
+    ],
+    "format": "ps",
+    "src": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yonztl.webp",
+    "hash": "7486d69b6b94a90cb5ea08cb63304f08",
+    "image": "https://cdn.thespinearchive.xyz/file/the-spine-archive-storage/custom/1yonztl.webp",
+    "created_utc": 1797687717
   }
 ]
